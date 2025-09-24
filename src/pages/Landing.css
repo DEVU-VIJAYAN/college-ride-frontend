@@ -1,0 +1,35 @@
+/* Landing.css */
+.landing-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('/images/landing-bg.jpg') no-repeat center center / cover;
+  position: relative;
+}
+
+.landing-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: 1;
+}
+
+.overlay {
+  position: relative;
+  z-index: 2;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding: 24px;
+}
+
+.landing-text {
+  color: var(--accent-yellow);
+  font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+  text-align: center;
+  font-weight: 700;
+  max-width: 1000px;
+}
